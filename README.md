@@ -1,0 +1,30 @@
+Data processing
+	compute_mse_ncep2.ipynb
+	calculate_vorticity_mode_3_4.ipynb
+	calculate_mse_mode_3_4.ipynb
+	derive_mse_vorticity_specific_humidity_coefficients.ipynb
+
+EOF analysis
+	east_aisan_monsoon_eof.ipynb 
+	mse_vertical_integral_eof.ipynb
+
+Moisture budget
+	moisture_budget_mode_groups.ipynb
+	moisture_budget_mode_groups_sensitivity.ipynb
+	integrate_moisture_budgets.ipynb
+
+Reconstruction
+	variables_reconstruction.ipynb
+	variables_reconstruction_mode_groups.ipynb
+	variables_reconstruction_mode_groups_sensitivity.ipynb
+	preicpitation_reconstruction.ipynb
+	evaporation_analysis.ipynb
+	variables_reconstruction_extended_pcs.ipynb
+	
+Plotting
+	plot_mode_groups_reconstructed_fields_first_16_pentads.ipynb
+	plot_easm_reconstructed_fields_first_16_pentads.ipynb
+	plot_ncep2_humidity_and_zonal_wind_pentads.ipynb
+	plot_GPCP_mode_groups_v850_shum850_zonal_means.ipynb
+	visualize_moisture_budget_zonal_means.ipynb
+	visualize_moisture_budget_zonal_means_sensitivity.ipynb
